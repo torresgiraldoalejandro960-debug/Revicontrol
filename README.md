@@ -6,13 +6,18 @@ Conduce Tranquilo Nosotros Te Avisamos
 ## Proyecto formativo
 ## Integrantes y roles: 
 Angela Maria García García - Product owner
+
 Alejandro Torres Giraldo - Scrum master
+
 Andersson Augusto Gutiérrez Zapata - Developer
+
 Jeison Stiven Velez Lopez - Developer
+
 Alejandro Marín Morales - Developer
+
  
 ## Descripción
-Desarrollo de un software para centros de diagnostico automotriz (CDA), que automatiza el proceso de manejo de datos de los clientes y enviar notificación sobre el vencimiento de la revisión técnico mecánica, permitiendo a los usuarios recibir recordatorios y gestionar sus citas de manera eficiente. 
+Revicontrol es una solución de software enfocada en centralizar y automatizar la gestión de la vida vehicular de los conductores colombianos. A través de una aplicación móvil para Android e iOS, permite almacenar documentos vehiculares de forma segura con acceso sin conexión, recibir alertas automáticas sobre vencimientos de SOAT y revisión técnico-mecánica, consultar restricciones de pico y placa, verificar multas en el SIMIT y planificar viajes con asistencia inteligente. Complementariamente, cuenta con un portal web para administradores y Centros de Diagnóstico Automotriz con convenio, desde donde se gestiona la información de conductores y se optimiza la operación del centro. Todo esto con el objetivo de reducir el incumplimiento documental, contribuir a la seguridad vial y acompañar al conductor en su movilidad diaria dentro del marco legal colombiano. 
 
 
 
